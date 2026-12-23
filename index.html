@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Haas, je loopschema</title>
+<meta name="claude:search" content="Een loopcoach voor je gsm. Je kiest een doel van je eerste kilometer tot 100 km en krijgt een schema dat zich aanpast aan hoe je je voelt, met tempo's, intervallen, kracht en een eigen figuur in 3D dat vlotter loopt naarmate jij meer loopt. Hardloopapp, trainingsschema, running coach, start to run.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Gratis loopschema van je eerste kilometer tot 100 km. Past zich aan aan hoe je je voelt. Zonder account, alles blijft op je toestel.">
+<meta name="theme-color" content="#d92d1a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Haas">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icoon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icoon-180.png">
+<link rel="preload" href="fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/onest.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="app"></div>
+<dialog id="blad" aria-label="Details"><div id="blad-in"></div></dialog>
+<div id="lopen" class="lopen rood" hidden></div>
+<div id="melding" role="status" aria-live="polite"></div>
+<noscript><p style="padding:24px">Haas heeft JavaScript nodig. Zet het aan in je browser.</p></noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
