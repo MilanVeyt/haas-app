@@ -2,16 +2,6 @@
 
 Een gratis loopschema dat zich aanpast aan hoe je je voelt, van je eerste kilometer tot 100 km. Je hebt geen account nodig en alles blijft op je toestel.
 
-<p>
-<img src="schermafbeeldingen/9-eerste-scherm.png" width="240" alt="Het eerste scherm, met een rond blauw figuur op loopschoenen">
-<img src="schermafbeeldingen/2-jij.png" width="240" alt="Je haas in 3D, met de vijf vormen waarin hij groeit">
-<img src="schermafbeeldingen/5-vrienden.png" width="240" alt="Vier figuren op afstand van elkaar: hoe ver je staat tegenover je vrienden">
-<img src="schermafbeeldingen/3-opbouw.png" width="240" alt="Kiezen hoe je je weken opbouwt">
-<img src="schermafbeeldingen/6-wedstrijdplan.png" width="240" alt="Een wedstrijdplan met doorkomsttijden">
-</p>
-
-De loper en de vrienden op deze beelden zijn verzonnen.
-
 ## Wat je ermee kan
 
 - Een schema volgen met rustige loopjes, tempo, intervallen, heuvels en kracht
